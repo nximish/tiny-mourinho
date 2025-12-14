@@ -1,0 +1,39 @@
+.venv/
+__pycache__/
+*.pyc
+checkpoints/
+logs/
+data/raw/
+data/processed/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model weights
+*.pt
+*.pth
+*.bin
+*.ckpt
+*.safetensors
+
+# HuggingFace cache
+.cache/
+huggingface/
+transformers/
+
+# Environment / secrets
+.env
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Python environments (nested)
+Lib/
+Scripts/
+Include/
+pyvenv.cfg
+
+# Torch / CUDA artifacts (safety)
+**/site-packages/
+

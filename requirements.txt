@@ -1,0 +1,25 @@
+# data collection / scraping / processing
+youtube-transcript-api
+yt-dlp
+beautifulsoup4
+requests
+newspaper3k
+pandas
+langdetect
+pysrt
+tqdm
+pydub
+rapidfuzz
+
+# optional audio transcription
+openai-whisper
+
+# training & tooling
+jupyterlab
+matplotlib
+scikit-learn
+scipy
+tokenizers
+
+# convenience
+python-dotenv
